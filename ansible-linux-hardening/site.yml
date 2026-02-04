@@ -1,0 +1,9 @@
+- name: Linux Server Hardening and Health Automation
+  hosts: servers
+  become: yes
+
+  roles:
+    - users
+    - ssh
+    - packages
+    - healthcheck

@@ -1,0 +1,6 @@
+- name: Create admin user
+  user:
+    name: "{{ admin_user }}"
+    groups: sudo
+    shell: /bin/bash
+    create_home: yes

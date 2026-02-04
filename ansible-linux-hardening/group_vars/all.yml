@@ -1,0 +1,5 @@
+admin_user: devops
+base_packages:
+  - curl
+  - vim
+  - htop

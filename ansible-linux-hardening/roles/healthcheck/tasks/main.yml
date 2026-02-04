@@ -1,0 +1,9 @@
+- name: Get disk usage
+  shell: df -h /
+  register: disk_output
+
+- name: Save disk report locally
+  copy:
+    content: "{{ disk_output.stdout }}"
+    dest: "./reports/{{ inventory_hostname }}_disk.txt"
+  delegate_to: localhost
